@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.db
+.env
+.pytest_cache/
+node_modules/
+frontend/dist/
+backend/data/consented_uploads/
+backend/data/skin_dataset/
+.ipynb_checkpoints/
